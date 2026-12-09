@@ -1,0 +1,35 @@
+/* Shared CSS for the component blueprints. Numeric design values are limited to measurements recorded from the live site. */
+:root {
+  --nm-plum: #381128;
+  --nm-purple-plum: #5d1b4e;
+  --nm-cta-pink: #990f4b;
+  --nm-navy: #152638;
+  --nm-navy-alt: #152637;
+  --nm-white: #ffffff;
+  --nm-cream: #f2e6d8;
+  --nm-cream-alt: #f2e6d9;
+  --nm-lavender: #f2e5f6;
+  --nm-cyan: #e4fbff;
+  --nm-blue: #cae1f4;
+  --nm-muted: #6d7882;
+  --nm-font: Montserrat, sans-serif;
+  --nm-mono: 'Roboto Mono', monospace;
+  --nm-script: 'Square Peg', cursive;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--nm-navy); background: var(--nm-white); font-family: var(--nm-font); }
+a { color: inherit; }
+.nm-announcement { display: flex; align-items: center; justify-content: center; color: var(--nm-white); background: var(--nm-plum); font-weight: 700; }
+.nm-button { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; border: 1px solid var(--nm-plum); border-radius: 0; color: var(--nm-plum); background: var(--nm-lavender); box-shadow: 4px 4px 0 -1px var(--nm-plum); text-decoration: none; cursor: pointer; }
+.nm-button--pink { color: var(--nm-white); background: var(--nm-cta-pink); }
+.nm-button:focus-visible, a:focus-visible, button:focus-visible { outline: auto; outline-color: var(--nm-cta-pink); }
+.nm-container { width: min(100% - 60px, 1100px); margin-inline: auto; }
+.nm-script { color: var(--nm-plum); font: 400 75px/90px var(--nm-script); }
+.nm-hero-title { margin: 0; color: var(--nm-plum); font: 900 45px/54px var(--nm-font); }
+.nm-body { font: 400 19px/34.2px var(--nm-font); }
+.nm-panel { color: var(--nm-navy); }
+.nm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 341px), 1fr)); }
+.nm-proof { color: var(--nm-white); background: var(--nm-plum); }
+.nm-card { border: 1px solid var(--nm-plum); border-radius: 0; }
+.nm-stat { color: var(--nm-blue); font: 900 37px/40.7px var(--nm-font); }
+.nm-footer { color: var(--nm-white); background: var(--nm-plum); }
